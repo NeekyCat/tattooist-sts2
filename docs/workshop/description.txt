@@ -1,0 +1,22 @@
+[h1]Scar The Tattooist[/h1]
+[b]v{VERSION}[/b] · Windows / Steam · Slay the Spire 2 {GAME_VERSION} · [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3737335127]BaseLib {BASELIB_VERSION}+[/url]
+
+カードにルーンを刻んで魔力を込め、時には自身にルーンを彫って力を得るインクレットの変異体「スカー」を追加する非公式の無料キャラクターMODです。
+専用カード82種、エンチャント13種、レリック4種、ポーション1種が含まれます。
+BaseLibとScarを購読し、両方を有効にしてください。手動版との二重導入にご注意ください。マルチプレイは未検証です。
+
+This free, unofficial character mod adds Scar, a mutant Inklet who carves runes into cards to enchant them and sometimes into their own body to gain power.
+Includes 82 cards, 13 enchantments, 4 relics and 1 potion.
+Subscribe to BaseLib and Scar, then enable both. Move manual copies outside the game folder first. Multiplayer is unverified.
+
+日本語 / English / 简体中文 / 한국어
+
+[h2]制作と参加 / Credits and contributions[/h2]
+企画・アイデア・キャラクター原案は作者、初版の独自コードと画像はすべてCodex生成です。日本語以外はCodex翻訳です。イラストや翻訳の改善を特に歓迎します。安全のため投稿は手作業で確認し、承認に時間がかかることがあります。
+I created the concept, game design and character. I used Codex to generate all original code and artwork for the initial release and to translate the Japanese text into the other languages. Illustrations and translation feedback are especially welcome. I review each contribution manually for safety, so approval may take time.
+
+[url={REPO}/issues]イラスト・翻訳・不具合 / Artwork, translations and bugs[/url]
+[url={REPO}/releases/tag/v{VERSION}]GitHub Release · SHA-256 · v{VERSION}[/url]
+[url={REPO}/commit/{COMMIT}]Source · {COMMIT}[/url]
+[url={REPO}/blob/v{VERSION}/CREDITS.md]Scar The Tattooist Project · MIT (code) / CC BY 4.0 (art) · Credits[/url]
+Unofficial fan project. Not affiliated with Mega Crit.

@@ -1,0 +1,5 @@
+{
+  "OPTION_SCAR_ETCH.name": "刻印",
+  "OPTION_SCAR_ETCH.description": "从[gold]牌组[/gold]中选择1张牌。\n从3种随机[gold]附魔[/gold]中选择1种永久赋予该牌。",
+  "OPTION_SCAR_ETCH.descriptionDisabled": "没有可刻印的牌。"
+}

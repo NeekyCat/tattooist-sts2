@@ -1,0 +1,5 @@
+{
+  "OPTION_SCAR_ETCH.name": "刻印",
+  "OPTION_SCAR_ETCH.description": "[gold]デッキ[/gold]のカードを1枚選択する。\nランダムな3つの[gold]エンチャント[/gold]から1つを選んで付与する。",
+  "OPTION_SCAR_ETCH.descriptionDisabled": "刻印できるカードがない。"
+}

@@ -1,0 +1,14 @@
+{
+  "SCAR-STARLIT_NIB.title": "Starlit Nib",
+  "SCAR-STARLIT_NIB.description": "The first [blue]3[/blue] times you play an [gold]Enchanted[/gold] card each combat, draw [blue]1[/blue] card.",
+  "SCAR-STARLIT_NIB.flavor": "Even the sky is made of words.",
+  "SCAR-ECHO_PRISM.title": "Echo Prism",
+  "SCAR-ECHO_PRISM.description": "The first enchanted card you play each combat is played one extra time.",
+  "SCAR-ECHO_PRISM.flavor": "The same line. A different memory.",
+  "SCAR-POCKET_ATELIER.title": "Pocket Atelier",
+  "SCAR-POCKET_ATELIER.description": "At [gold]Rest Sites[/gold], you can [gold]Etch[/gold] a card in your [gold]Deck[/gold]. Choose [blue]1[/blue] of [blue]3[/blue] random [gold]Enchantments[/gold] to give it permanently.",
+  "SCAR-POCKET_ATELIER.flavor": "A workshop fits wherever a drop can settle.",
+  "SCAR-CELESTIAL_NIB.title": "Celestial Nib",
+  "SCAR-CELESTIAL_NIB.description": "The first [blue]3[/blue] times you play an [gold]Enchanted[/gold] card each combat, draw [blue]1[/blue] card and gain {Energy:energyIcons()}.",
+  "SCAR-CELESTIAL_NIB.flavor": "I alone know how it feels when life rolls high."
+}

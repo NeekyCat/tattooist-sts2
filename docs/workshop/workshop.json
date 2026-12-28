@@ -1,0 +1,6 @@
+{
+  "title": "Scar The Tattooist",
+  "visibility": "private",
+  "changeNote": "Scar v{VERSION} | {COMMIT}",
+  "dependencies": [3737335127]
+}

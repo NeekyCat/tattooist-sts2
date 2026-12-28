@@ -1,0 +1,5 @@
+{
+  "OPTION_SCAR_ETCH.name": "Etch",
+  "OPTION_SCAR_ETCH.description": "Choose a card in your [gold]Deck[/gold].\nChoose 1 of 3 random [gold]Enchantments[/gold] to give it permanently.",
+  "OPTION_SCAR_ETCH.descriptionDisabled": "No eligible cards to etch."
+}

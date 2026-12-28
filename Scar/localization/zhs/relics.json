@@ -1,0 +1,14 @@
+{
+  "SCAR-STARLIT_NIB.title": "读星之针",
+  "SCAR-STARLIT_NIB.description": "每场战斗中，前[blue]3[/blue]次打出已[gold]附魔[/gold]的牌时，各抽[blue]1[/blue]张牌。",
+  "SCAR-STARLIT_NIB.flavor": "连天空也是由文字构成的。",
+  "SCAR-ECHO_PRISM.title": "回响棱镜",
+  "SCAR-ECHO_PRISM.description": "每场战斗中，你打出的第一张已[gold]附魔[/gold]的牌会额外打出一次。",
+  "SCAR-ECHO_PRISM.flavor": "笔迹相同，记忆却不同。",
+  "SCAR-POCKET_ATELIER.title": "折叠工坊",
+  "SCAR-POCKET_ATELIER.description": "你可以在[gold]休息处[/gold]进行[gold]刻印[/gold]。\n从[gold]牌组[/gold]中选择[blue]1[/blue]张牌，再从[blue]3[/blue]种随机[gold]附魔[/gold]中选择[blue]1[/blue]种永久赋予该牌。",
+  "SCAR-POCKET_ATELIER.flavor": "只要容得下一滴墨，就放得下一间工坊。",
+  "SCAR-CELESTIAL_NIB.title": "刻星之针",
+  "SCAR-CELESTIAL_NIB.description": "每场战斗中，前[blue]3[/blue]次打出已[gold]附魔[/gold]的牌时，各抽[blue]1[/blue]张牌并获得{Energy:energyIcons()}。",
+  "SCAR-CELESTIAL_NIB.flavor": "只有我知道，人生抽到上上签是什么滋味。"
+}

@@ -1,0 +1,5 @@
+{
+  "OPTION_SCAR_ETCH.name": "각인",
+  "OPTION_SCAR_ETCH.description": "[gold]덱[/gold]에서 카드 1장을 선택합니다.\n무작위 [gold]인챈트[/gold] 3개 중 1개를 선택해 영구적으로 부여합니다.",
+  "OPTION_SCAR_ETCH.descriptionDisabled": "각인할 수 있는 카드가 없습니다."
+}

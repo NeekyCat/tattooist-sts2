@@ -1,0 +1,20 @@
+{
+  "SCAR-TATTOOIST.title": "墨痕",
+  "SCAR-TATTOOIST.shortTitle": "Scar",
+  "SCAR-TATTOOIST.titleObject": "墨痕",
+  "SCAR-TATTOOIST.description": "获得了智慧的变异墨宝。\n借助用墨水刻下的[gold]附魔[/gold]之力，扫清一切阻碍。",
+  "SCAR-TATTOOIST.bestiaryQuote": "墨迹干了，思绪还在。",
+  "SCAR-TATTOOIST.bestiaryKillQuote": "这一滴墨里，记下了你。",
+  "SCAR-TATTOOIST.cardsModifierTitle": "墨痕卡牌",
+  "SCAR-TATTOOIST.cardsModifierDescription": "墨痕的卡牌现在会出现在奖励和商店中。",
+  "SCAR-TATTOOIST.goldMonologue": "金子很难溶进墨水里。",
+  "SCAR-TATTOOIST.aromaPrinciple": "旧羊皮纸和铁的气味",
+  "SCAR-TATTOOIST.eventDeathPrevention": "原来还剩一滴。",
+  "SCAR-TATTOOIST.possessiveAdjective": "它的",
+  "SCAR-TATTOOIST.pronounObject": "它",
+  "SCAR-TATTOOIST.pronounPossessive": "它的",
+  "SCAR-TATTOOIST.pronounSubject": "它",
+  "SCAR-TATTOOIST.unlockText": "初始即可选择。",
+  "SCAR-TATTOOIST.banter.alive.endTurnPing": "下一行，交给你了。",
+  "SCAR-TATTOOIST.banter.dead.endTurnPing": "请把我的名字写下来。"
+}

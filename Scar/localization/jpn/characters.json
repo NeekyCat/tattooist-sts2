@@ -1,0 +1,20 @@
+{
+  "SCAR-TATTOOIST.title": "スカー",
+  "SCAR-TATTOOIST.shortTitle": "Scar",
+  "SCAR-TATTOOIST.titleObject": "スカー",
+  "SCAR-TATTOOIST.description": "知性を得たインクレットの突然変異体。\nインクで刻んだ[gold]エンチャント[/gold]の力で邪魔者を排除する。",
+  "SCAR-TATTOOIST.bestiaryQuote": "乾いても、思考は消えない。",
+  "SCAR-TATTOOIST.bestiaryKillQuote": "この一滴に、君を記した。",
+  "SCAR-TATTOOIST.cardsModifierTitle": "スカーのカード",
+  "SCAR-TATTOOIST.cardsModifierDescription": "スカーのカードが出現するようになる。",
+  "SCAR-TATTOOIST.goldMonologue": "金はインクに溶けにくい。",
+  "SCAR-TATTOOIST.aromaPrinciple": "古い羊皮紙と鉄の匂い",
+  "SCAR-TATTOOIST.eventDeathPrevention": "まだ一滴、残っていた。",
+  "SCAR-TATTOOIST.possessiveAdjective": "スカーの",
+  "SCAR-TATTOOIST.pronounObject": "スカーを",
+  "SCAR-TATTOOIST.pronounPossessive": "スカーのもの",
+  "SCAR-TATTOOIST.pronounSubject": "スカー",
+  "SCAR-TATTOOIST.unlockText": "最初から選択可能。",
+  "SCAR-TATTOOIST.banter.alive.endTurnPing": "次の一行は、君に。",
+  "SCAR-TATTOOIST.banter.dead.endTurnPing": "私の名を、書き留めてくれ。"
+}

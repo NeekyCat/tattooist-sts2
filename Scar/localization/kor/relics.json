@@ -1,0 +1,14 @@
+{
+  "SCAR-STARLIT_NIB.title": "별을 읽는 바늘",
+  "SCAR-STARLIT_NIB.description": "매 전투에서 [gold]인챈트[/gold]된 카드를 처음 [blue]3[/blue]번 사용할 때마다 카드를 [blue]1[/blue]장 뽑습니다.",
+  "SCAR-STARLIT_NIB.flavor": "하늘도 말로 이루어져 있다.",
+  "SCAR-ECHO_PRISM.title": "잔향의 프리즘",
+  "SCAR-ECHO_PRISM.description": "매 전투에서 처음 사용하는 [gold]인챈트[/gold]된 카드를 한 번 더 사용합니다.",
+  "SCAR-ECHO_PRISM.flavor": "같은 필체. 다른 기억.",
+  "SCAR-POCKET_ATELIER.title": "접이식 공방",
+  "SCAR-POCKET_ATELIER.description": "[gold]휴식 장소[/gold]에서 [gold]각인[/gold]할 수 있습니다.\n[gold]덱[/gold]에서 카드 [blue]1[/blue]장을 선택하고, 무작위 [gold]인챈트[/gold] [blue]3[/blue]개 중 [blue]1[/blue]개를 선택해 영구적으로 부여합니다.",
+  "SCAR-POCKET_ATELIER.flavor": "잉크 한 방울이 깃들 틈만 있으면 그곳이 곧 공방이다.",
+  "SCAR-CELESTIAL_NIB.title": "별을 새기는 바늘",
+  "SCAR-CELESTIAL_NIB.description": "매 전투에서 [gold]인챈트[/gold]된 카드를 처음 [blue]3[/blue]번 사용할 때마다 카드를 [blue]1[/blue]장 뽑고 {Energy:energyIcons()}를 얻습니다.",
+  "SCAR-CELESTIAL_NIB.flavor": "운이 따르는 삶이 어떤 건지 아는 건 나뿐이다."
+}

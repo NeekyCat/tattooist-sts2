@@ -1,0 +1,20 @@
+{
+  "SCAR-TATTOOIST.title": "Scar",
+  "SCAR-TATTOOIST.shortTitle": "Scar",
+  "SCAR-TATTOOIST.titleObject": "Scar",
+  "SCAR-TATTOOIST.description": "A mutant Inklet that gained sentience.\nUses the power of [gold]Enchantments[/gold] etched in ink to eliminate anyone in its way.",
+  "SCAR-TATTOOIST.bestiaryQuote": "Even dry ink remembers.",
+  "SCAR-TATTOOIST.bestiaryKillQuote": "One drop is enough to remember you.",
+  "SCAR-TATTOOIST.cardsModifierTitle": "Scar’s Cards",
+  "SCAR-TATTOOIST.cardsModifierDescription": "Scar’s cards can appear in rewards.",
+  "SCAR-TATTOOIST.goldMonologue": "Gold is slow to dissolve.",
+  "SCAR-TATTOOIST.aromaPrinciple": "Old parchment and iron",
+  "SCAR-TATTOOIST.eventDeathPrevention": "One drop remained.",
+  "SCAR-TATTOOIST.possessiveAdjective": "its",
+  "SCAR-TATTOOIST.pronounObject": "it",
+  "SCAR-TATTOOIST.pronounPossessive": "its",
+  "SCAR-TATTOOIST.pronounSubject": "it",
+  "SCAR-TATTOOIST.unlockText": "Available immediately.",
+  "SCAR-TATTOOIST.banter.alive.endTurnPing": "The next line is yours.",
+  "SCAR-TATTOOIST.banter.dead.endTurnPing": "Write down my name."
+}

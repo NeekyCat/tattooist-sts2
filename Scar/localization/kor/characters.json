@@ -1,0 +1,20 @@
+{
+  "SCAR-TATTOOIST.title": "스카",
+  "SCAR-TATTOOIST.shortTitle": "Scar",
+  "SCAR-TATTOOIST.titleObject": "스카",
+  "SCAR-TATTOOIST.description": "지성을 얻은 돌연변이 잉클릿입니다.\n잉크로 새긴 [gold]인챈트[/gold]의 힘으로 앞을 가로막는 자들을 제거합니다.",
+  "SCAR-TATTOOIST.bestiaryQuote": "잉크가 말라도 생각은 지워지지 않아.",
+  "SCAR-TATTOOIST.bestiaryKillQuote": "이 한 방울에 너를 새겼어.",
+  "SCAR-TATTOOIST.cardsModifierTitle": "스카 카드",
+  "SCAR-TATTOOIST.cardsModifierDescription": "이제 스카 카드가 보상과 상점에 등장합니다.",
+  "SCAR-TATTOOIST.goldMonologue": "금은 잉크에 잘 녹지 않아.",
+  "SCAR-TATTOOIST.aromaPrinciple": "낡은 양피지와 쇠 냄새",
+  "SCAR-TATTOOIST.eventDeathPrevention": "아직 한 방울 남아 있었군.",
+  "SCAR-TATTOOIST.possessiveAdjective": "스카의",
+  "SCAR-TATTOOIST.pronounObject": "스카를",
+  "SCAR-TATTOOIST.pronounPossessive": "스카의 것",
+  "SCAR-TATTOOIST.pronounSubject": "스카",
+  "SCAR-TATTOOIST.unlockText": "처음부터 선택할 수 있습니다.",
+  "SCAR-TATTOOIST.banter.alive.endTurnPing": "다음 줄은 네게 맡길게.",
+  "SCAR-TATTOOIST.banter.dead.endTurnPing": "내 이름을 적어 줘."
+}

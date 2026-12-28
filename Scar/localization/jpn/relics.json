@@ -1,0 +1,14 @@
+{
+  "SCAR-STARLIT_NIB.title": "星読みの針",
+  "SCAR-STARLIT_NIB.description": "[gold]エンチャント[/gold]されたカードをプレイするたび、カードを[blue]1[/blue]枚引く（各戦闘で[blue]3[/blue]回まで）。",
+  "SCAR-STARLIT_NIB.flavor": "空も言葉で出来ている。",
+  "SCAR-ECHO_PRISM.title": "残響のプリズム",
+  "SCAR-ECHO_PRISM.description": "各戦闘で最初にプレイする[gold]エンチャント[/gold]されたカードをもう1回プレイする。",
+  "SCAR-ECHO_PRISM.flavor": "同じ筆跡。違う記憶。",
+  "SCAR-POCKET_ATELIER.title": "折り畳み式の工房",
+  "SCAR-POCKET_ATELIER.description": "[gold]休憩所[/gold]で[gold]刻印[/gold]できるようになる。\n[gold]デッキ[/gold]のカード[blue]1[/blue]枚を選択し、ランダムな[blue]3[/blue]つの[gold]エンチャント[/gold]から[blue]1[/blue]つを選んで付与する。",
+  "SCAR-POCKET_ATELIER.flavor": "一滴の隙間さえあれば、そこが工房になる。",
+  "SCAR-CELESTIAL_NIB.title": "星を刻む針",
+  "SCAR-CELESTIAL_NIB.description": "[gold]エンチャント[/gold]されたカードをプレイするたび、カードを[blue]1[/blue]枚引き、{Energy:energyIcons()}を得る（各戦闘で[blue]3[/blue]回まで）。",
+  "SCAR-CELESTIAL_NIB.flavor": "私だけ、上振れの生を知っている。"
+}
